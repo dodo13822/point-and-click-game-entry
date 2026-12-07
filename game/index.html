@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Keeper's Last Light — a point and click game</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="game">
+  <header id="titlebar">
+    <div>
+      <h1>The Keeper's Last Light</h1>
+      <p id="objective">Relight the great lamp before the ship comes in at midnight.</p>
+    </div>
+    <div id="title-buttons">
+      <button type="button" id="mute-button" aria-pressed="false">Sound: On (M)</button>
+      <button type="button" id="restart-button">Restart (R)</button>
+    </div>
+  </header>
+
+  <main id="scene" aria-label="The keeper's study at the Grey Gull lighthouse">
+    <div id="win-glow" hidden></div>
+    <div id="light-beam" hidden></div>
+    <div id="win-panel" hidden>
+      <h2 id="win-title">The light is back.</h2>
+      <p id="win-message"></p>
+      <button type="button" id="play-again">Play again</button>
+    </div>
+  </main>
+
+  <section id="dialogue" aria-live="polite">
+    <img id="dialogue-portrait" src="assets/maren-portrait.jpg"
+         alt="Portrait of Maren, the lighthouse keeper">
+    <div id="dialogue-words">
+      <p id="dialogue-name">Maren</p>
+      <p id="dialogue-text"></p>
+    </div>
+  </section>
+
+  <footer id="inventory">
+    <p id="inventory-label">Satchel</p>
+    <div id="inventory-slots"></div>
+    <p id="inventory-hint"></p>
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
